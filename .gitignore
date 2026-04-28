@@ -3,7 +3,6 @@ billing-app/frontend/node_modules/
 billing-app/backend/vendor/
 
 # Environment files
-**/.env
 **/.env.local
 
 # Next.js build output
@@ -30,7 +29,8 @@ billing-app/backend/vendor/
 Thumbs.db
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
+config.bat
+node_modules
